@@ -1,0 +1,33 @@
+# --- Python Temizliği ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# --- Çevresel Değişkenler ve Sanal Ortamlar ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- nSpell Özel Ayarları (API Anahtarları ve Sözlükler) ---
+# Kendi API anahtarını ve yerel ayarlarını GitHub'a uçurmamak için:
+settings.json
+
+# Yerel olarak eklediğin özel kelimelerin GitHub'da paylaşılmaması için:
+user_dictionary.txt
+
+# --- PyInstaller (Exe Derleme Klasörleri) ---
+# Derleme sırasında oluşan devasa gereksiz dosyalar ve nihai exe:
+build/
+dist/
+*.spec
+
+# --- Editör ve IDE Ayarları ---
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
